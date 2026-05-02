@@ -1,6 +1,6 @@
 '''
 Daniel Black
-IS 303
+IS 303 - A01
 
 Inputs:
 Restaurant name
